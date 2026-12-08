@@ -1,4 +1,4 @@
-# corpusAI Cloud Pricing: charts
+Cloud Pricing: charts
 
 The free, interactive charts of [corpusAI Cloud Pricing](https://cloud.trycorpus.ai/), served at
 [cloud.trycorpus.ai/charts](https://cloud.trycorpus.ai/charts) and
